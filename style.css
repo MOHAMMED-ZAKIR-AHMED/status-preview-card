@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: hsl(233, 47%, 7%);
+}
+
+.container{
+    width: 75vw;
+    /* height: 70vh; */
+    background-color: hsl(244, 38%, 16%);
+    border-radius: 10px;
+    margin-top: 8%;
+    margin-left: 15%;
+    display:flex;
+    overflow: hidden;
+}
+
+.right{
+    width: 50%;
+    background-color: hsl(244, 38%, 16%);
+    /* position: relative; */
+}
+
+.right h1{
+    overflow: hidden;
+    width: fit-content;
+    color: hsl(0, 0%, 100%);
+    position: relative;
+    top: 12%;
+    left: 10%;
+    /* margin-top: 10%;
+    margin-left: 10%; */
+    background-color: hsl(244, 38%, 16%);
+
+}
+.right h1 > span{
+    color: hsl(277, 64%, 61%);
+    background-color: hsl(244, 38%, 16%);
+}
+.right  p{
+    width: fit-content;
+    font-size: 21px;
+    color:  hsla(0, 0%, 100%, 0.75);
+    position: relative;
+    top: 22%;
+    left: 10%;
+    /* margin-top: 7%;
+    margin-left: 10%; */
+    background-color: hsl(244, 38%, 16%);
+    display: inline;
+    text-wrap: wrap;
+    overflow: hidden;
+
+}
+.right .bottom{
+    overflow: hidden;
+    width: fit-content;
+    color:  hsl(0, 0%, 100%);
+    font-size: 28px;
+    position: relative;
+    top:35%;
+    left: 6%;
+    /* margin-left: 5%;
+    margin-top: 15%; */
+    background-color: hsl(244, 38%, 16%);
+}
+.right .bottom >b{
+    background-color: hsl(244, 38%, 16%);
+    padding: 25px;
+}
+.right .bottom >P{
+    color:  hsla(0, 0%, 100%, 0.75);
+    font-size: small;
+    display: inline-block;
+    /* padding: 0 30px 0 0; */
+    position: relative;
+    left: 24px;
+    margin-right: 32px;
+}
+.left{
+    width: 50%;
+    background-color: hsl(277, 64%, 61%);
+
+}
+.left img{
+    background-repeat: no-repeat;
+    opacity: 0.5;
+}
+
+@media (max-width: 600px) {
+    .container {
+        display: flex;
+        flex-direction: column-reverse;
+        width: 90vw;
+        margin: 0 auto;
+    }
+    .right, .left {
+        width: 100%;
+        text-align: center;
+    }
+    .left img {
+        width: 100%;
+    }
+    .right h1, .right p, .right .bottom {
+        position: static;
+        margin-top: 10px;
+    }
+}
